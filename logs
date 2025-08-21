@@ -1,0 +1,121 @@
+Time
+#
+Log Message
+4.6s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+4.6s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+4.6s	3	0.00s - to python to disable frozen modules.
+4.6s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+5.5s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+5.5s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+5.5s	7	0.00s - to python to disable frozen modules.
+5.5s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.9s	9	<class 'pandas.core.frame.DataFrame'>
+12.9s	10	RangeIndex: 254 entries, 0 to 253
+12.9s	11	Data columns (total 9 columns):
+12.9s	12	 #   Column          Non-Null Count  Dtype  
+12.9s	13	---  ------          --------------  -----  
+12.9s	14	 0   Order ID        254 non-null    int64  
+12.9s	15	 1   Date            254 non-null    object 
+12.9s	16	 2   Product         254 non-null    object 
+12.9s	17	 3   Price           254 non-null    float64
+12.9s	18	 4   Quantity        254 non-null    float64
+12.9s	19	 5   Purchase Type   254 non-null    object 
+12.9s	20	 6   Payment Method  254 non-null    object 
+12.9s	21	 7   Manager         254 non-null    object 
+12.9s	22	 8   City            254 non-null    object 
+12.9s	23	dtypes: float64(2), int64(1), object(6)
+12.9s	24	memory usage: 18.0+ KB
+13.4s	25	<class 'pandas.core.frame.DataFrame'>
+13.4s	26	RangeIndex: 254 entries, 0 to 253
+13.4s	27	Data columns (total 9 columns):
+13.4s	28	 #   Column          Non-Null Count  Dtype  
+13.4s	29	---  ------          --------------  -----  
+13.4s	30	 0   Order ID        254 non-null    int64  
+13.4s	31	 1   Date            254 non-null    object 
+13.4s	32	 2   Product         254 non-null    object 
+13.4s	33	 3   Price           254 non-null    float64
+13.4s	34	 4   Quantity        254 non-null    float64
+13.4s	35	 5   Purchase Type   254 non-null    object 
+13.4s	36	 6   Payment Method  254 non-null    object 
+13.4s	37	 7   Manager         254 non-null    object 
+13.4s	38	 8   City            254 non-null    object 
+13.4s	39	dtypes: float64(2), int64(1), object(6)
+13.4s	40	memory usage: 18.0+ KB
+13.5s	41	<class 'pandas.core.frame.DataFrame'>
+13.5s	42	RangeIndex: 254 entries, 0 to 253
+13.5s	43	Data columns (total 9 columns):
+13.5s	44	 #   Column          Non-Null Count  Dtype  
+13.5s	45	---  ------          --------------  -----  
+13.5s	46	 0   Order ID        254 non-null    int64  
+13.5s	47	 1   Date            254 non-null    object 
+13.5s	48	 2   Product         254 non-null    object 
+13.5s	49	 3   Price           254 non-null    float64
+13.5s	50	 4   Quantity        254 non-null    float64
+13.5s	51	 5   Purchase Type   254 non-null    object 
+13.5s	52	 6   Payment Method  254 non-null    object 
+13.5s	53	 7   Manager         254 non-null    object 
+13.5s	54	 8   City            254 non-null    object 
+13.5s	55	dtypes: float64(2), int64(1), object(6)
+13.5s	56	memory usage: 18.0+ KB
+13.8s	57	<class 'pandas.core.frame.DataFrame'>
+13.8s	58	RangeIndex: 254 entries, 0 to 253
+13.8s	59	Data columns (total 9 columns):
+13.8s	60	 #   Column          Non-Null Count  Dtype  
+13.8s	61	---  ------          --------------  -----  
+13.8s	62	 0   Order ID        254 non-null    int64  
+13.8s	63	 1   Date            254 non-null    object 
+13.8s	64	 2   Product         254 non-null    object 
+13.8s	65	 3   Price           254 non-null    float64
+13.8s	66	 4   Quantity        254 non-null    int64  
+13.8s	67	 5   Purchase Type   254 non-null    object 
+13.8s	68	 6   Payment Method  254 non-null    object 
+13.8s	69	 7   Manager         254 non-null    object 
+13.8s	70	 8   City            254 non-null    object 
+13.8s	71	dtypes: float64(1), int64(2), object(6)
+13.8s	72	memory usage: 18.0+ KB
+13.9s	73	<class 'pandas.core.frame.DataFrame'>
+13.9s	74	RangeIndex: 254 entries, 0 to 253
+13.9s	75	Data columns (total 9 columns):
+13.9s	76	 #   Column          Non-Null Count  Dtype         
+13.9s	77	---  ------          --------------  -----         
+13.9s	78	 0   Order ID        254 non-null    int64         
+13.9s	79	 1   Date            254 non-null    datetime64[ns]
+13.9s	80	 2   Product         254 non-null    object        
+13.9s	81	 3   Price           254 non-null    float64       
+13.9s	82	 4   Quantity        254 non-null    int64         
+13.9s	83	 5   Purchase Type   254 non-null    object        
+13.9s	84	 6   Payment Method  254 non-null    object        
+13.9s	85	 7   Manager         254 non-null    object        
+13.9s	86	 8   City            254 non-null    object        
+13.9s	87	dtypes: datetime64[ns](1), float64(1), int64(2), object(5)
+13.9s	88	memory usage: 18.0+ KB
+16.6s	89	<class 'pandas.core.frame.DataFrame'>
+16.6s	90	RangeIndex: 254 entries, 0 to 253
+16.6s	91	Data columns (total 10 columns):
+16.6s	92	 #   Column          Non-Null Count  Dtype         
+16.6s	93	---  ------          --------------  -----         
+16.6s	94	 0   Order ID        254 non-null    int64         
+16.6s	95	 1   Date            254 non-null    datetime64[ns]
+16.6s	96	 2   Product         254 non-null    object        
+16.6s	97	 3   Price           254 non-null    float64       
+16.6s	98	 4   Quantity        254 non-null    int64         
+16.6s	99	 5   Purchase Type   254 non-null    object        
+16.6s	100	 6   Payment Method  254 non-null    object        
+16.6s	101	 7   Manager         254 non-null    object        
+16.6s	102	 8   City            254 non-null    object        
+16.6s	103	 9   Revenue         254 non-null    float64       
+16.6s	104	dtypes: datetime64[ns](1), float64(2), int64(2), object(5)
+16.6s	105	memory usage: 20.0+ KB
+21.9s	106	/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+21.9s	107	  warn(
+22.0s	108	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+22.4s	109	[NbConvertApp] Writing 358797 bytes to __notebook__.ipynb
+24.1s	110	/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+24.1s	111	  warn(
+24.1s	112	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+25.2s	113	[NbConvertApp] Support files will be in __results___files/
+25.2s	114	[NbConvertApp] Making directory __results___files
+25.2s	115	[NbConvertApp] Making directory __results___files
+25.2s	116	[NbConvertApp] Making directory __results___files
+25.2s	117	[NbConvertApp] Making directory __results___files
+25.2s	118	[NbConvertApp] Writing 421046 bytes to __results__.html
